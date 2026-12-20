@@ -343,9 +343,10 @@ public class Main {
         generar errores sutiles si el orden no es el esperado.
       </li>
       <li>
-        <strong>No apto para modificar la interfaz</strong>: el Decorator solo puede extender el
-        comportamiento de los métodos definidos en el componente. Si necesitas agregar métodos
-        nuevos, este patrón no es la herramienta adecuada.
+        <strong>Métodos adicionales y transparencia</strong>: un decorador puede añadir métodos
+        públicos, pero estos no estarán disponibles a través del tipo común del componente.
+        Para usarlos, el cliente debe conocer un tipo que los exponga, perdiendo parte de la
+        transparencia de la cadena.
       </li>
     </ul>
   </section>
