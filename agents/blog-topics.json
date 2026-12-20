@@ -121,7 +121,8 @@
       "Runtime behavior"
     ],
     "priority": 8,
-    "status": "pending"
+    "status": "published",
+    "publishedAt": "2026-12-31T22:33:26.339Z"
   },
   {
     "title": "Flyweight en Java: Reduciendo el uso de memoria en objetos repetidos",
