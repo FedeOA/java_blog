@@ -85,11 +85,11 @@
       <li>… y así al infinito.</li>
     </ul>
     <p>
-      Cada combinación nueva implica una clase nueva. Esto viola el principio
-      <strong>Open/Closed</strong> (abierto para extensión, cerrado para modificación) y hace que
-      el código sea muy difícil de mantener. Además, si queremos cambiar el comportamiento de un
-      objeto concreto en tiempo de ejecución según alguna condición, la herencia directamente no
-      nos lo permite.
+      Cada combinación nueva implica una clase nueva, lo que hace que la jerarquía sea difícil de
+      mantener. Esto no viola por sí mismo el principio <strong>Open/Closed</strong>: la herencia
+      también permite extender sin modificar clases existentes. Sin embargo, cambiar la combinación
+      de comportamientos de un objeto concreto en tiempo de ejecución no es posible mediante
+      herencia por sí sola.
     </p>
     <p>
       El patrón Decorator resuelve exactamente este problema: en lugar de crear subclases para cada
